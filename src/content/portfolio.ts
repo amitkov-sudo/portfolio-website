@@ -63,15 +63,16 @@ export const SITE = {
     "Web development, booking systems, AI integration, research and model evaluation.",
   resumePath: "/api/resume",
   locationLine: "Las Vegas, NV",
-  priceRange: "$1,500 to $5,000+",
+  priceRange: "$3,000 to $7,000",
   pricing: "Quote prices depend on a variety of things such as project complexity and timeline.",
+  hours: "Each project includes up to 30 hours of work. Extra hours cost $110 each.",
   serviceArea: "Website builds are available to US residents only.",
 } as const;
 
 export const TRUST_POINTS: string[] = [
   "Founded by an AI researcher and engineer",
   "Written scope before any build work",
-  "Projects from $1,500",
+  "Projects from $3,000",
 ];
 
 export type Step = { title: string; description: string };
@@ -110,7 +111,7 @@ export type Faq = { q: string; a: string };
 export const FAQS: Faq[] = [
   {
     q: "How much does a website cost?",
-    a: "Projects range from $1,500 to $5,000+. Pages, booking and payment features, and AI tools set the final price.",
+    a: "Projects range from $3,000 to $7,000 and include up to 30 hours of work. Extra hours cost $110 each. Pages, booking and payment features, and AI tools set the final price.",
   },
   {
     q: "How long does a project take?",
