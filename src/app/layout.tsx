@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Alex Mitkov",
   },
   description:
-    "Alex Mitkov designs and builds websites, booking systems and AI tools for small businesses. Based in Las Vegas. Projects from $1,500.",
+    "Alex Mitkov designs and builds websites, booking systems and AI tools for small businesses. Based in Las Vegas. Projects from $3,000.",
   metadataBase: new URL("https://amitkov.dev"),
   openGraph: {
     title: "Alex Mitkov | Custom websites and AI workflows for small businesses",

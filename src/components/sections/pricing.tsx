@@ -20,11 +20,14 @@ export function Pricing() {
             >
               <span className="sr-only">{SITE.priceRange}</span>
               <span aria-hidden="true">
-                $<CountUp to={1500} /> to $<CountUp to={5000} />+
+                $<CountUp to={3000} /> to $<CountUp to={7000} />
               </span>
             </p>
             <p className="mt-3 text-sm leading-7 text-white/70">
               {SITE.pricing}
+            </p>
+            <p className="mt-2 text-sm leading-7 text-white/70">
+              {SITE.hours}
             </p>
             <p className="mt-2 flex items-center gap-2 text-xs font-medium text-white/60">
               <span className="h-1.5 w-1.5 rounded-full bg-sky-400" aria-hidden="true" />
